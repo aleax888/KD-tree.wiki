@@ -14,7 +14,7 @@
 ### 1. Nearest Neighbor
 ![nn](https://github.com/aleax888/KD-tree/blob/main/wiki%20kd_tree%20images/nn.png)
 
-![nn_console](https://github.com/aleax888/KD-tree/blob/main/wiki%20kd_tree%20images/nn_console.png)
+![nn_console](https://github.com/aleax888/KD-tree/blob/main/wiki%20kd_tree%20images/nn_console_img.png)
 ### 2. k Nearest Neighbor
 k value = 3
 
